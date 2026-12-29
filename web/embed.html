@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Max Payne 2 Web Port | Player embed demo</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin:0; color:#f8f7f4; background:#090a0c; font:16px/1.5 system-ui,sans-serif }
+  main { max-width:1200px; margin:auto }
+  iframe { display:block; width:100%; aspect-ratio:16/9; min-height:320px; border:0 }
+  footer { display:flex; gap:1.2em; flex-wrap:wrap; padding:1rem; justify-content:center }
+  a { color:#ff968c; text-underline-offset:.25em }
+  a:focus-visible { outline:2px solid white; outline-offset:4px }
+  p { margin:0 auto; padding:2rem 1rem; max-width:52ch; text-align:center }
+  [hidden] { display:none }
+</style>
+</head>
+<body>
+<main>
+  <p id="fallback">This player needs cross-origin isolation. Open the game in its own tab to play.</p>
+  <footer>
+    <a href="https://maxpayne2.net/embed" target="_blank" rel="noopener">Open player in a new tab ↗</a>
+    <a href="https://maxpayne2.net/guide/#controls" target="_blank" rel="noopener">Controls</a>
+    <a href="https://maxpayne2.net/guide/#fix" target="_blank" rel="noopener">Loading help</a>
+  </footer>
+</main>
+<script>
+  if (window.crossOriginIsolated && typeof SharedArrayBuffer !== 'undefined') {
+    const frame = document.createElement('iframe');
+    frame.title = 'Max Payne 2 on MaxPayne2.net';
+    frame.allow = 'cross-origin-isolated; fullscreen; gamepad; autoplay';
+    frame.allowFullscreen = true;
+    frame.src = 'https://maxpayne2.net/embed';
+    document.querySelector('#fallback').replaceWith(frame);
+  }
+</script>
+</body>
+</html>

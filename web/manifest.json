@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "Max Payne 2",
+  "short_name": "Max Payne 2",
+  "description": "The original Max Payne 2 (PC, 2003) in your browser, on a computer or a phone.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "categories": [
+    "games"
+  ]
+}
