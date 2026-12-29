@@ -13,7 +13,10 @@ If you want to play, open the hosted version. This source snapshot contains no c
 | Check your PC, phone or Chromebook before loading | [Device requirements](https://maxpayne2.net/guide/#devices) |
 | Find the keyboard, mouse, gamepad or touch controls | [Controls and Bullet Time](https://maxpayne2.net/guide/#controls) |
 | Continue a chapter on the same browser profile | [Browser saves](https://maxpayne2.net/guide/#saves) |
-| Investigate a paused download or graphics warning | [Loading help](https://maxpayne2.net/guide/#fix) |
+| Investigate a paused download or graphics warning | [Loading help](https://maxpayne2.net/loading-fix/) |
+| Identify a chapter by location | [Missions and chapter index](https://maxpayne2.net/missions/) |
+| Compare simulated launch results | [Browser compatibility tests](https://maxpayne2.net/device-tests/) |
+| Follow the path from the graphics probe to browser saves | [How the player works](https://maxpayne2.net/how-it-works/) |
 | Report a problem with the hosted player | [Contact Ahsan](https://maxpayne2.net/contact/) |
 
 ## Embed the player
